@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Евгений Маркелов, примеры работ</title>
+<meta name="description" content="Страница с примерами работ: боты для Telegram, автоматизация на n8n и Google Apps Script, настройка Битрикс24, чат-поддержка. Портфолио фрилансера с ссылками на GitHub.">
+<style>
+:root{--bg:#f7f8f6;--fg:#1d2420;--mut:#5d6862;--line:#dde2dd;--acc:#1f6f5c;--card:#ffffff;--tag:#e6efeb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#141816;--fg:#e8ede9;--mut:#9aa69f;--line:#2a312d;--acc:#5fc3a6;--card:#1b201d;--tag:#223029;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#141816;--fg:#e8ede9;--mut:#9aa69f;--line:#2a312d;--acc:#5fc3a6;--card:#1b201d;--tag:#223029;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.55 Inter,system-ui,sans-serif;padding-block:40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+main{max-width:720px;margin:0 auto;display:flex;flex-direction:column;gap:28px}
+h1{font:600 28px/1.2 "Space Grotesk",Inter,sans-serif;margin:0 0 8px;text-wrap:balance}
+h2{font:600 15px/1.3 "Space Grotesk",Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:0}
+p{margin:0}
+.lead{color:var(--mut)}
+a{color:var(--acc)}
+.list{display:flex;flex-direction:column;gap:14px}
+.p{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;min-width:0}
+.p h3{font:600 18px/1.3 "Space Grotesk",Inter,sans-serif;margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{background:var(--tag);font-size:13px;padding:2px 8px;border-radius:4px}
+.note{font-size:14px;color:var(--mut)}
+</style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Space+Grotesk:wght@600&display=swap">
+</head>
+<body>
+<main>
+<header>
+<h1>Евгений Маркелов</h1>
+<p class="lead">Работаю удалённо, только письменно. Почти три года вёл письменный чат с клиентами, отдельно собираю ботов и автоматизацию. Ниже небольшие проекты, которые сделал сам. Код на <a href="https://github.com/Woligin" target="_blank" rel="noopener">github.com/Woligin</a>.</p>
+</header>
+
+<section class="list">
+<h2>Проекты</h2>
+
+<div class="p">
+<h3>Бот первой линии поддержки на n8n</h3>
+<p>Отвечает покупателям на частые вопросы: возврат, статус заказа, вопросы не по теме. Ответы строит через Gemini API.</p>
+<div class="tags"><span>n8n</span><span>Gemini API</span><span>Telegram</span></div>
+<p class="note"><a href="https://github.com/Woligin/n8n-support-bot" target="_blank" rel="noopener">Код на GitHub</a></p>
+</div>
+
+<div class="p">
+<h3>Мониторинг остатков Wildberries</h3>
+<p>Скрипт для Google Таблиц. Берёт остатки через API статистики WB, суммирует по артикулам, считает, на сколько дней хватит товара, и ставит статус: «Срочно», «Заказать», «Ок». Раз в день обновляется по триггеру.</p>
+<div class="tags"><span>Google Apps Script</span><span>WB API</span><span>Google Таблицы</span></div>
+<p class="note">Работает в демо-режиме на тестовых данных. На живом токене магазина не проверял. <a href="https://github.com/Woligin/wb-stock-monitor" target="_blank" rel="noopener">Код на GitHub</a></p>
+</div>
+
+<div class="p">
+<h3>CartGuard, помощник для покупок с правилами</h3>
+<p>Агент собирает корзину и проверяет её по набору правил: лимиты, запрещённые категории. Оплата проходит через песочницу PayPal. Gemini подключается по желанию, без него работают обычные правила. Без внешних зависимостей, есть тесты.</p>
+<div class="tags"><span>Node.js</span><span>PayPal sandbox</span><span>Gemini</span></div>
+<p class="note">Учебный проект, настоящих платежей нет.</p>
+</div>
+
+<div class="p">
+<h3>«Новичок: первые 90 дней»</h3>
+<p>Небольшое веб-приложение для адаптации нового сотрудника. Показывает риски по правилам из logic.js, данные вымышленные. Есть тесты на <code>node --test</code> и отчёт, можно выложить на GitHub Pages.</p>
+<div class="tags"><span>HTML/JS</span><span>Node.js</span><span>тесты</span></div>
+<p class="note">Демо на выдуманных данных.</p>
+</div>
+
+<div class="p">
+<h3>FAQ-бот для Telegram</h3>
+<p>Отвечает на частые вопросы через Gemini. Если нейросеть недоступна, подбирает ответ по ключевым словам. Без внешних библиотек.</p>
+<div class="tags"><span>Node.js</span><span>Telegram Bot API</span><span>Gemini</span></div>
+<p class="note"><a href="https://github.com/Woligin/ai-faq-telegram-bot" target="_blank" rel="noopener">Код на GitHub</a></p>
+</div>
+
+<div class="p">
+<h3>Оповещения о ценах на крипту</h3>
+<p>Бот присылает уведомления по ценам с Binance и Bybit. Только оповещения, торговли нет.</p>
+<div class="tags"><span>Node.js</span><span>Telegram</span></div>
+<p class="note"><a href="https://github.com/Woligin/crypto-alerts-telegram-bot" target="_blank" rel="noopener">Код на GitHub</a></p>
+</div>
+
+<div class="p">
+<h3>Битрикс24 для чат-поддержки</h3>
+<p>Настроил на своём портале открытые линии, CRM и роботов. Могу сделать то же под задачу: подключить каналы, распределение обращений, шаблоны ответов.</p>
+<div class="tags"><span>Битрикс24</span><span>открытые линии</span><span>CRM</span></div>
+</div>
+</section>
+
+<section class="list">
+<h2>Что умею</h2>
+<p>Диалоги с клиентами письменно, продажи в чате, работа с возражениями, отчётность. Ботов на Node.js и Telegram Bot API, сводные в Google Таблицах, Git, Postman и API, базовый SQL, английский письменный B1+. Нет Python, 1С и коммерческих кейсов с отзывами.</p>
+</section>
+
+<p class="note">Работаю только письменно, без звонков. Оплата по этапам, код и доступы передаю после последнего платежа.</p>
+</main>
+</body>
+</html>
